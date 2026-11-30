@@ -12669,6 +12669,24 @@
       ],
       "has_transcript": true,
       "id": 685
+    },
+    {
+      "number": "1.4.13",
+      "title": "ep1.4.13 Code for Nagasakiの藤本さん",
+      "date": "2026-11-29",
+      "duration": "10:08",
+      "description": "Code for Nagasakiの藤本さんをゲストに迎えて、シビックテックに関わったキッカケを伺います。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-13-Code-for-Nagasaki-e3t5lsl",
+      "tags": [
+        "ゲスト",
+        "Code for",
+        "シビックテック"
+      ],
+      "transcript": "",
+      "links": [],
+      "has_transcript": true,
+      "id": 686
     }
   ]
 }
