@@ -12687,6 +12687,28 @@
       "links": [],
       "has_transcript": true,
       "id": 686
+    },
+    {
+      "number": "1.4.14",
+      "title": "ep1.4.14 ドローンの活用について",
+      "date": "2026-12-01",
+      "duration": "10:11",
+      "description": "Code for Nagasakiの藤本さんをゲストに迎えて、ドローンの活用についての話を伺います。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-14-e3t5lu1",
+      "tags": [
+        "ゲスト",
+        "Code for"
+      ],
+      "transcript": "",
+      "links": [
+        {
+          "title": "関連リンク",
+          "url": "https://fujimoto.co.uk/fj.nagasaki/sample/"
+        }
+      ],
+      "has_transcript": true,
+      "id": 687
     }
   ]
 }
