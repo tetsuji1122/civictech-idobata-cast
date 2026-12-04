@@ -12709,6 +12709,24 @@
       ],
       "has_transcript": true,
       "id": 687
+    },
+    {
+      "number": "1.4.15",
+      "title": "ep1.4.15 畑と夜間飛行とおいしいもの",
+      "date": "2026-12-03",
+      "duration": "12:49",
+      "description": "Code for Nagasakiの藤本さんをゲストに迎えて、最近取り組んでいることや長崎のおいしいものの話を伺います。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-15-e3t5m05",
+      "tags": [
+        "ゲスト",
+        "Code for",
+        "地域"
+      ],
+      "transcript": "",
+      "links": [],
+      "has_transcript": true,
+      "id": 688
     }
   ]
 }
