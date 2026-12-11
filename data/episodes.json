@@ -12759,6 +12759,22 @@
       "links": [],
       "has_transcript": true,
       "id": 690
+    },
+    {
+      "number": "1.4.18",
+      "title": "ep1.4.18 「ポッドキャストの5年を振り返る」：石井に聞く",
+      "date": "2026-12-10",
+      "duration": "10:15",
+      "description": "テーマは「ポッドキャストの5年を振り返る」。質問は10問に絞り、1問あたり1分ほどで答えてもらいます。第３弾は「石井に聞く」です。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-18-5-e3tegjo",
+      "tags": [
+        "雑談"
+      ],
+      "transcript": "",
+      "links": [],
+      "has_transcript": true,
+      "id": 691
     }
   ]
 }
