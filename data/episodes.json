@@ -12777,6 +12777,24 @@
       "id": 691
     },
     {
+      "number": "1.4.19",
+      "title": "ep1.4.19 Code for Nagasakiの磯崎さん",
+      "date": "2026-12-13",
+      "duration": "11:16",
+      "description": "Code for Nagasakiの磯崎さんをゲストに迎えて、シビックテックに関わったキッカケを伺います。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-19-Code-for-Nagasaki-e3ttevk",
+      "tags": [
+        "ゲスト",
+        "Code for",
+        "シビックテック"
+      ],
+      "transcript": "",
+      "links": [],
+      "has_transcript": true,
+      "id": 692
+    },
+    {
       "number": "1.4.20",
       "title": "ep1.4.20 ブレストにハマっています",
       "date": "2026-12-15",
@@ -12791,7 +12809,7 @@
       "transcript": "",
       "links": [],
       "has_transcript": true,
-      "id": 692
+      "id": 693
     }
   ]
 }
