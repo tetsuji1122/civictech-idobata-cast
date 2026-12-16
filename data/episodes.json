@@ -12775,6 +12775,23 @@
       "links": [],
       "has_transcript": true,
       "id": 691
+    },
+    {
+      "number": "1.4.20",
+      "title": "ep1.4.20 ブレストにハマっています",
+      "date": "2026-12-15",
+      "duration": "15:20",
+      "description": "Code for Nagasakiの磯崎さんをゲストに迎えて、最近ハマっているブレインストーミングについて伺います。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-20-e3ttf2q",
+      "tags": [
+        "ゲスト",
+        "Code for"
+      ],
+      "transcript": "",
+      "links": [],
+      "has_transcript": true,
+      "id": 692
     }
   ]
 }
