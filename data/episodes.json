@@ -12810,6 +12810,24 @@
       "links": [],
       "has_transcript": true,
       "id": 693
+    },
+    {
+      "number": "1.4.21",
+      "title": "ep1.4.21 ヴィヴィくんとおにぎり",
+      "date": "2026-12-17",
+      "duration": "11:18",
+      "description": "Code for Nagasakiの磯崎さんをゲストに迎えて、J1長崎ヴィファーレンの公式キャラクターのヴィヴィくんと長崎のおいしいものでおにぎりを紹介してもらいます。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-21-e3ttf7b",
+      "tags": [
+        "ゲスト",
+        "Code for",
+        "地域"
+      ],
+      "transcript": "",
+      "links": [],
+      "has_transcript": true,
+      "id": 694
     }
   ]
 }
