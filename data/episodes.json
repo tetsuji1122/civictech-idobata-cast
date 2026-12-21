@@ -12828,6 +12828,27 @@
       "links": [],
       "has_transcript": true,
       "id": 694
+    },
+    {
+      "number": "1.4.22",
+      "title": "ep1.4.22 シビックテック入門が出たよ",
+      "date": "2026-12-20",
+      "duration": "12:37",
+      "description": "シビックテック入門の本を紹介します。シビックテックについて「知る」「つくる」「続ける」の視点からまとめた一冊です。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-4-22-e3ud9sg",
+      "tags": [
+        "シビックテック"
+      ],
+      "transcript": "",
+      "links": [
+        {
+          "title": "関連リンク",
+          "url": "https://www.utp.or.jp/book/b10206005.html"
+        }
+      ],
+      "has_transcript": true,
+      "id": 695
     }
   ]
 }
