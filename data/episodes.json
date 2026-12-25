@@ -12865,6 +12865,28 @@
       "links": [],
       "has_transcript": true,
       "id": 696
+    },
+    {
+      "number": "1.5.0",
+      "title": "ep1.5.0 全国シビックテックコミュニティマップを作ったよ",
+      "date": "2026-12-24",
+      "duration": "13:20",
+      "description": "全国シビックテックコミュニティマップをつくったので紹介します。",
+      "thumbnail": "img/logo.png",
+      "spotifyUrl": "https://podcasters.spotify.com/pod/show/civictechcast/episodes/ep1-5-0-e3uda23",
+      "tags": [
+        "Code for",
+        "シビックテック"
+      ],
+      "transcript": "",
+      "links": [
+        {
+          "title": "関連リンク",
+          "url": "https://otkzh.github.io/civic-tech-japan-map/#/"
+        }
+      ],
+      "has_transcript": true,
+      "id": 697
     }
   ]
 }
