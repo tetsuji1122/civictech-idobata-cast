@@ -16,6 +16,9 @@
   <link href="https://cdn.jsdelivr.net/npm/@mdi/font@6.x/css/materialdesignicons.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/vuetify@2.x/dist/vuetify.min.css" rel="stylesheet">
   <style>
+    [v-cloak] {
+      display: none !important;
+    }
     #app {
       background:#FFC300
     }
@@ -45,7 +48,7 @@
 </head>
 <body>
 <!-- HTML -->
-<div id="app" >
+<div id="app" v-cloak>
   <v-app>
     <v-main>
       <v-container>
