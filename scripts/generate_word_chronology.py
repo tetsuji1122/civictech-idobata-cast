@@ -181,10 +181,18 @@ def generate_chronology():
             "max": max_val
         })
 
+    ep_2021 = ep_counts.get('2021', 50)
+    latest_year = YEARS[-1]
+    ep_latest = ep_counts.get(latest_year, 0)
+    notes_text = (
+        f"2021年は9月配信開始（{ep_2021}話）・{latest_year}年は途中経過（{ep_latest}話）です。"
+        "AIによる自動文字起こしデータをもとに集計しているため、表記ゆれや誤変換を含みうる点にご留意ください。"
+    )
+
     result = {
         "years": yearly_data,
         "keyword_trends": keyword_trends,
-        "notes": "2021年は9月配信開始（50話）・2026年は途中経過（92話）です。AIによる自動文字起こしデータをもとに集計しているため、表記ゆれや誤変換を含みうる点にご留意ください。"
+        "notes": notes_text
     }
 
     with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
