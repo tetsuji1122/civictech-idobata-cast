@@ -15,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css?family=Roboto:100,300,400,500,700,900" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/@mdi/font@6.x/css/materialdesignicons.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/vuetify@2.x/dist/vuetify.min.css" rel="stylesheet">
+  <link href="css/style.css?v=20261122" rel="stylesheet">
   <style>
     [v-cloak] {
       display: none !important;
@@ -50,42 +51,142 @@
 <!-- HTML -->
 <div id="app" v-cloak>
   <v-app>
+    <!-- ヘッダー -->
+    <v-app-bar app flat class="header-toolbar">
+      <v-container class="py-0">
+        <v-row align="center" justify="space-between" class="flex-nowrap">
+          <v-col cols="auto" class="d-flex align-center py-1">
+            <!-- ハンバーガーメニューボタン（スマホのみ表示） -->
+            <v-app-bar-nav-icon 
+              @click="drawer = !drawer" 
+              class="d-md-none mr-2"
+              color="#003049"
+            ></v-app-bar-nav-icon>
+            <a href="index.html" style="display: inline-block; line-height: 0;">
+              <img class="pc d-none d-md-block" src="img/logo.png" alt="シビックテック井戸端キャスト" height="50" style="cursor: pointer;">
+              <img class="sp d-md-none" src="img/logo.png" alt="シビックテック井戸端キャスト" height="38" style="cursor: pointer;">
+            </a>
+          </v-col>
+          <!-- PCメニュー（スマホでは非表示） -->
+          <v-col cols="auto" class="d-none d-md-block py-1 text-no-wrap">
+            <v-btn text class="nav-btn" href="index.html">
+              <v-icon left>mdi-home</v-icon>
+              HOME
+            </v-btn>
+            <v-btn text class="nav-btn" href="episodes.html">
+              <v-icon left>mdi-podcast</v-icon>
+              EPISODE
+            </v-btn>
+            <v-btn text class="nav-btn" href="search.html">
+              <v-icon left>mdi-magnify</v-icon>
+              SEARCH
+            </v-btn>
+            <v-btn text class="nav-btn" href="about.html">
+              <v-icon left>mdi-information</v-icon>
+              ABOUT
+            </v-btn>
+            <v-btn text class="nav-btn" href="countdowntimer.html">
+              <v-icon left>mdi-timer</v-icon>
+              TIMER
+            </v-btn>
+          </v-col>
+        </v-row>
+      </v-container>
+    </v-app-bar>
+
+    <!-- ハンバーガーメニュー（スマホ用） -->
+    <v-navigation-drawer
+      v-model="drawer"
+      temporary
+      fixed
+      class="d-md-none"
+    >
+      <v-list nav dense>
+        <v-list-item>
+          <v-list-item-avatar>
+            <img src="img/logo.png" alt="シビックテック井戸端キャスト">
+          </v-list-item-avatar>
+          <v-list-item-content>
+            <v-list-item-title>メニュー</v-list-item-title>
+          </v-list-item-content>
+        </v-list-item>
+        <v-divider></v-divider>
+        <v-list-item href="index.html">
+          <v-list-item-icon>
+            <v-icon>mdi-home</v-icon>
+          </v-list-item-icon>
+          <v-list-item-content>
+            <v-list-item-title>HOME</v-list-item-title>
+          </v-list-item-content>
+        </v-list-item>
+        <v-list-item href="episodes.html">
+          <v-list-item-icon>
+            <v-icon>mdi-podcast</v-icon>
+          </v-list-item-icon>
+          <v-list-item-content>
+            <v-list-item-title>EPISODE</v-list-item-title>
+          </v-list-item-content>
+        </v-list-item>
+        <v-list-item href="search.html">
+          <v-list-item-icon>
+            <v-icon>mdi-magnify</v-icon>
+          </v-list-item-icon>
+          <v-list-item-content>
+            <v-list-item-title>SEARCH</v-list-item-title>
+          </v-list-item-content>
+        </v-list-item>
+        <v-list-item href="about.html">
+          <v-list-item-icon>
+            <v-icon>mdi-information</v-icon>
+          </v-list-item-icon>
+          <v-list-item-content>
+            <v-list-item-title>ABOUT</v-list-item-title>
+          </v-list-item-content>
+        </v-list-item>
+        <v-list-item href="countdowntimer.html">
+          <v-list-item-icon>
+            <v-icon>mdi-timer</v-icon>
+          </v-list-item-icon>
+          <v-list-item-content>
+            <v-list-item-title>TIMER</v-list-item-title>
+          </v-list-item-content>
+        </v-list-item>
+      </v-list>
+    </v-navigation-drawer>
+
     <v-main>
       <v-container>
-        <v-toolbar flat id="tools" justify="center" >
-          <a href="index.html" style="display: inline-block; line-height: 0;">
-            <img class="pc d-none d-md-block" src="img/logo.png" alt="シビックテック井戸端キャスト" height="50" style="cursor: pointer;">
-            <img class="sp d-md-none" src="img/logo.png" alt="シビックテック井戸端キャスト" height="38" style="cursor: pointer;">
-          </a>
-          <!--
-          <v-img max-height="90" max-width="280" src="logo.png"></v-img>
-          -->
-          <v-row justify="center" align-contents="center">
+        <v-toolbar flat id="tools" justify="center">
+          <v-row justify="center" align="center" class="flex-wrap">
             <v-btn-toggle
-            color="primary"
-            dense
-            group
-          >
-            <v-btn v-bind:disabled="isStart" @click="doPlay" large>
-              <v-icon color="white" x-large>mdi-play</v-icon>
-            </v-btn>
-            <v-btn v-bind:disabled="isStop" @click="doStop" large>
-              <v-icon color="white" x-large>mdi-stop</v-icon>
-            </v-btn>
-            <v-btn @click="doRestart" large>
-              <v-icon color="white" x-large>mdi-restart</v-icon>
-            </v-btn>
-          </v-btn-toggle>
-          <v-text-field v-bind:disabled="isStart"
-          v-model="defaultCount"
-          label="countdown seconds"
-          type="number"
-          color="#003049"
-          style="margin-top: 15px;"
-          flat
-          dense
-          @change="init"
-        ></v-text-field>
+              color="primary"
+              dense
+              group
+              class="mr-4 my-2"
+            >
+              <v-btn v-bind:disabled="isStart" @click="doPlay" large>
+                <v-icon color="white" x-large>mdi-play</v-icon>
+              </v-btn>
+              <v-btn v-bind:disabled="isStop" @click="doStop" large>
+                <v-icon color="white" x-large>mdi-stop</v-icon>
+              </v-btn>
+              <v-btn @click="doRestart" large>
+                <v-icon color="white" x-large>mdi-restart</v-icon>
+              </v-btn>
+            </v-btn-toggle>
+            <div style="max-width: 180px;" class="my-2">
+              <v-text-field
+                v-bind:disabled="isStart"
+                v-model="defaultCount"
+                label="countdown seconds"
+                type="number"
+                color="#003049"
+                flat
+                dense
+                hide-details
+                @change="init"
+              ></v-text-field>
+            </div>
           </v-row>
         </v-toolbar>
         <v-row justify="center" align-content="center">
@@ -151,6 +252,7 @@
    el: '#app',
    vuetify: new Vuetify(),
    data: { 
+     drawer: false, // ハンバーガーメニューの開閉状態
      message: 'Hello world!',
      defaultCount: DEFAULT_COUNT,
      timerCount: DEFAULT_COUNT,
